@@ -1,5 +1,5 @@
 <p align=right> 
 s ㅤ<a href="https://pianoman.atabook.org/">ata</a> </p>ㅤ
 
-no description about me, and that alone should narrow 
-down your interpretation of me
+i may int first but i Am not looking forward 
+to make any more friends in this game. 
